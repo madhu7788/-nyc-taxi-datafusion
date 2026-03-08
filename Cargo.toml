@@ -1,0 +1,9 @@
+[package]
+name = "yellow_taxi_datafusion"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+datafusion = { version = "52", features = ["parquet", "datetime_expressions"] }
+anyhow = "1"
